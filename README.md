@@ -525,3 +525,4 @@ A curated list of awesome papers, tools, datasets, and resources at the intersec
 * [Time Series Library](https://github.com/thuml/Time-Series-Library)
 
 * [Python Library for Outlier and Anomaly Detection](https://github.com/yzhao062/pyod)
+* [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
